@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <script src="slide.js" defer></script>
+    <title>Turismo e Viagens</title>
+</head>
+
+<body>
+    <header>
+        <nav class="menu">
+            <ul>
+                <li><a href="portifolio.html">HOME</a></li>
+                <li><a href="#sbr">SOBRE</a></li>
+                <li><a href="#Destinos">DESTINOS</a></li>
+                <li><a href="#all-forms">PAGAMENTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="slider">
+        <div class="slider-content">
+
+            <input type="radio" name="btn-radio" id="radio1">
+            <input type="radio" name="btn-radio" id="radio2">
+            <input type="radio" name="btn-radio" id="radio3">
+            
+            <div class="slide-box primeiro">
+                <img class="banner" src="image/Viajaré Descubra o mundo, viva seus sonhos.png" alt="">
+            </div>
+
+            <div class="slide-box ">
+                <img class="banner" src="image/FAÇA DESSE OS SEUS MELHORES MOMENTOS.png" alt="">
+            </div>
+
+            <div class="slide-box ">
+                <img class="banner" src="image/VEJA NOSSAS PROMOÇÕES.png" alt="">
+            </div>
+
+            <div class="nav-auto">
+                <div class="auto-btn1"></div>
+                <div class="auto-btn2"></div>
+                <div class="auto-btn3"></div>
+            </div>
+
+            <div class="nav-manual">
+                <label for="radio1" class="manual-btn"></label>
+                <label for="radio2" class="manual-btn"></label>
+                <label for="radio3" class="manual-btn"></label>
+            </div>
+            
+        </div>
+    </section>
+    <main>
+        <section id="sbr">
+            <div class="sobre">
+                <h1>Economize 30% na sua próxima estadia</h1><br>
+                <p>Fundada em Cuiabá, coração do Brasil, a Viajaré nasceu com o propósito de transformar viagens em
+                    experiências
+                    inesquecíveis. Com raízes firmes em nossa terra e um olhar voltado para o horizonte, nos orgulhamos
+                    de
+                    oferecer a nossos clientes não apenas roteiros incríveis, mas também a certeza de que cada detalhe
+                    será
+                    cuidadosamente planejado.</p><br>
+                <p>Nossa equipe é formada por especialistas apaixonados por viagens, comprometidos em criar itinerários
+                    personalizados que atendam às suas expectativas e superem seus sonhos. Da simplicidade de um refúgio
+                    tranquilo ao luxo de uma aventura única, estamos aqui para garantir que sua jornada seja segura,
+                    confortável
+                    e repleta de momentos memoráveis.
+                    veniam molestias error qui doloribus nulla, id labore quo quis eveniet vero amet.</p><br>
+                <p>Na Viajaré, confiança é a nossa bússola. Desde nossos primeiros passos em Cuiabá, conquistamos a
+                    credibilidade de nossos clientes ao colocar suas necessidades em primeiro lugar. Seja para explorar
+                    o
+                    mundo
+                    ou descobrir tesouros escondidos no Brasil, estamos prontos para fazer da sua viagem uma experiência
+                    transformadora.</p><br>
+                <p>Viajaré: descubra o mundo, viva seus sonhos.</p>
+            </div>
+        </section>
+
+        <section class="especialidades">
+            <div class="Interface">
+                <h2 class="titulo">Ofertas de viagens<span> Imperdíveis!</span></h2>
+                <div class="flex">
+                    <div class="especialidades-box">
+
+                        <h3>Fernando de noronha</h3>
+                        <img class="imagens" src="image/download (1).jpeg" alt="">
+                        <p>R$ 2576,22</p>
+                    </div>
+                    <div class="especialidades-box">
+
+                        <h3>Lençois Maranhenses</h3>
+                        <img class="imagens" src="image/lençois maranhenses.jpeg" alt="">
+                        <p>R$ 1876,88</p>
+                    </div>
+                    <div class="especialidades-box">
+
+                        <h3>Salvador</h3>
+                        <img class="imagens" src="image/salvador.jpg" alt="">
+                        <p>R$ 2004.78</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="especialidades" id="Destinos">
+            <div class="Interface">
+                <h2 class="titulo">Não perca essa <span>Oportuniade!</span></h2>
+                <div class="flex">
+                    <div class="especialidades-box">
+
+                        <h3>Rio de janeiro</h3>
+                        <img class="imagens" src="image/rio de janeiro.jpeg" alt="">
+                        <p>R$ 1936,88</p>
+                    </div>
+                    <div class="especialidades-box">
+
+                        <h3>Pernambuco</h3>
+                        <img class="imagens" src="image/download.jpeg" alt="">
+                        <p>R$ 1747,90</p>
+                    </div>
+                    <div class="especialidades-box">
+                        <h3>Gramado</h3>
+                        <img class="imagens" src="image/Natal-Luz.webp" alt="">
+                        <p>R$ 2663.88</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="all-forms">
+
+            <h1 class="titulo-pagamento">Registro de <span>Vendas</span></h1>
+
+            <div class="formulario">
+                <form action="" method="get">
+
+                    <input type="text" name="" id="nomeViagem" placeholder="Nome da viagem:">
+                    <input type="number" name="" id="valorViagem" placeholder="Valor da viagem R$:">
+
+                    <input class="btn-pedido" type="button" value="Adicionar ao pedido" onclick="adicionaViagem() ">
+
+                    <div class="cupom">
+                        <h2>Itens Contratados</h2>
+                        <ul id="cupomFiscal"></ul>
+                        <p id="total"></p>
+                    </div>
+
+                    <h2>Forma de Pagamento</h2>
+                    <div class="flex">
+                        <label for="formaPagamento">Dinheiro/pix</label> <input type="radio" name="pagamento"
+                            id="debito">
+                        <label for="formaPagamento">Crédito:</label> <input type="radio" name="pagamento" id="credito">
+                    </div>
+                    <input class="btn-finaliza" type="button" value="Finalizar compra" onclick="finalizaCompra() ">
+
+                    <div id="resultadoFinal"></div>
+
+                </form>
+            </div>
+
+            <h1 class="letra-invisivel">--------</h1>
+        </section>
+    </main>
+    <footer>
+        <p>Desenvolvido por Luiz Felipe Neves Barboza :<a class="link-rodapé"
+                href="https://www.youtube.com/watch?v=wU0DH7rRDhM">luiz69617@estudante.ifb.edu.br </a></p>
+    </footer>
+
+
+
+</body>
+
+</html>

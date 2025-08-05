@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior:smooth;
+    
+}
+/* gerais */
+body{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+background-color: #000000;
+scroll-behavior:smooth;
+ 
+}  
+h1{
+    text-align: justify;
+    margin-left: 20px;
+    color: #ececec;
+    
+}
+h2{
+    margin-bottom: 10px;
+    color: white;
+}
+p{
+    color: #ececec;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.flex{
+    display: flex;
+}
+span{
+    color: red;
+}
+label{
+    color: #ececec;
+}
+/* cabeçalho */
+header a {
+    color: gray;
+    text-decoration: none;
+    display: inline-block;
+    
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 10px 40px;
+
+}
+.menu{
+    margin: auto;
+    text-align: right;
+    background-color: #000000;
+    font-size: 20px;
+    
+}
+
+
+/* sobre */
+.sobre{
+    background-color: #181717;
+    padding: 40px 3%;
+    color: white;
+    
+}
+
+/* formulario */
+#all-forms{
+    background-color:#181717 ;
+
+
+}
+#all-forms p{
+    text-align: center;
+    
+}
+form{
+    width: 500px;
+    margin: 0 auto;
+    padding: 40px 2%;
+    background-color: #23292b;
+    border-radius: 15px;
+    
+    
+}
+input{
+    width: 100%;
+    height: 30px;
+    margin-bottom: 10px;
+    padding-left: 5px;
+    box-sizing: border-box;
+    
+}
+
+.letra-invisivel{
+    color: #181717;
+}
+/* rodape */
+footer{
+    background-color: #000000;
+    text-align: center;
+    padding: 10px;
+    
+}
+.link-rodapé{
+    color: gray;
+    text-decoration: none;
+    display: inline-block;
+}
+/* elementos do registro de pagamento */
+.titulo-pagamento{
+    padding: 30px 3%;
+}
+.cupom{
+    margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 10px;
+}
+.btn-pedido{
+background-color: #4343af;
+border-radius: 5px;
+margin-top: 15px ;
+}
+.btn-finaliza{
+background-color: #b93939;
+border-radius: 5px;
+
+}
+.btn-finaliza:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 8px red;
+    transition: .5s;
+}
+.btn-pedido:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 8px blue;
+    transition: .5s;
+}
+#credito{
+    height: 15px;
+    margin-bottom: 20px;
+    box-sizing:border-box;
+}
+
+#debito{
+    height: 15px;
+    margin-bottom: 20px;
+    box-sizing:border-box;
+}
+
+/* estilo especialidades */
+section.especialidades {
+    padding: 40px 4%;
+}
+
+section.especialidades .flex {
+    gap: 60px;
+}
+
+.especialidades .especialidades-box {
+    color: white;
+    padding: 40px;
+    border: 2px solid white;
+    margin-top: 45px;
+    border-radius: 25px;
+}
+
+.especialidades .especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 8px green;
+    transition: .5s;
+}
+
+.especialidades .especialidades-box h3 {
+    font-size: 28px;
+    margin: 15px 0px;
+}
+.especialidades-box p{
+    padding: 40px 4%;
+    color: #ececec;
+    font-size: 50px
+}
+.imagens{
+    width: 400px;
+    height:400px;
+}
+
+/* estilo slider */
+
+section.slider{
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+    padding: 0 !important;
+    overflow: hidden;
+
+}
+.slider-content{
+    width: 400%;
+    height: auto;
+    display: flex;
+}
+.slider-content input{
+    display: none;
+}
+.slide-box{
+    width: 25%;
+    height: auto;
+    position: relative;
+    text-align: center;
+    transition: 1s;
+}
+.slide-box img{
+    width: 100%;
+}
+
+.nav-manual , .nav-auto{
+    position: absolute;
+    width: 100%;
+    margin-top: 37.5%;
+    display: flex;
+    justify-content: center;
+}
+.nav-manual .manual-btn , .nav-auto div{
+    border: 1px solid red;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: .2s;
+}
+.nav-manual .manual-btn:not(:last-child), .nav-auto div:not(:last-child) {
+    margin-right: 10px;
+}
+.nav-manual .manual-btn:hover{
+    background-color: red;
+}
+#radio1:checked ~ .nav-auto .auto-btn1,#radio2:checked ~ .nav-auto .auto-btn2,#radio3:checked ~ .nav-auto .auto-btn3{
+    background-color: red;
+}
+
+#radio1:checked ~ .primeiro{
+    margin-left: 0%;
+}
+#radio2:checked ~ .primeiro{
+    margin-left: -25%;
+}
+#radio3:checked ~ .primeiro{
+    margin-left: -50%;
+}
+
